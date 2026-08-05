@@ -1,2 +1,2 @@
 # CodeAlpha_LanguageTranslationTool
-Language Translation Tool using Python
+CodeAlpha Language Translation Tool using Python
